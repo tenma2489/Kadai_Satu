@@ -1262,23 +1262,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMove
   bulletPrefab_: {fileID: 789762683021152724, guid: e4e552ae9d676154682d86bcf6816c1e, type: 3}
-  fire_:
-    m_Name: Fire_
-    m_Type: 0
-    m_ExpectedControlType: 
-    m_Id: ef763eb1-ae2e-4092-a3c8-76c42f898b2a
-    m_Processors: 
-    m_Interactions: 
-    m_SingletonActionBindings:
-    - m_Name: 
-      m_Id: a85d5f70-a93f-4850-967b-7751269f6b0c
-      m_Path: <Keyboard>/#(Z)
-      m_Interactions: 
-      m_Processors: 
-      m_Groups: 
-      m_Action: Fire_
-      m_Flags: 0
-    m_Flags: 0
 --- !u!4 &1904120446 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3920368780031717306, guid: 147b0eb43b981814b9f0ae73a82698ed, type: 3}
@@ -1434,7 +1417,7 @@ Transform:
   m_GameObject: {fileID: 2024789549}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.9, y: 0, z: 1.43}
+  m_LocalPosition: {x: -1.1, y: 1.47, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1579,15 +1562,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3920368780031717306, guid: 147b0eb43b981814b9f0ae73a82698ed, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.11
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3920368780031717306, guid: 147b0eb43b981814b9f0ae73a82698ed, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.39
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3920368780031717306, guid: 147b0eb43b981814b9f0ae73a82698ed, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.22103
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3920368780031717306, guid: 147b0eb43b981814b9f0ae73a82698ed, type: 3}
       propertyPath: m_LocalRotation.w
